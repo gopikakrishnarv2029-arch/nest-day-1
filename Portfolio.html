@@ -1,0 +1,134 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gopika - My Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f0fa;
+        }
+
+        nav {
+            background: #302044;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            cursor: pointer;
+        }
+
+        nav a:hover {
+            color: pink;
+        }
+
+        section {
+            display: none;
+            padding: 60px;
+            text-align: center;
+        }
+
+        .photo {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 50%;
+            display: block;
+            margin: 20px auto;
+        }
+
+        #details {
+            display: block;
+        }
+
+        h1 {
+            color: #573477;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+
+            section {
+                padding: 30px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>GOPIKA</h2>
+
+    <div>
+        <a onclick="showPage('details')">Details</a>
+        <a onclick="showPage('skills')">Skills</a>
+        <a onclick="showPage('contacts')">Contacts</a>
+    </div>
+</nav>
+
+<section id="details">
+    <h1>Personal Details</h1>
+
+    <img src="photo.jpeg"
+         alt="Photo of Gopika Krishna R V"
+         class="photo">
+
+    <p>Name: Gopika Krishna R V</p>
+    <p>Course: B.Tech Computer Science</p>
+    <p>Year: Second Year</p>
+    <p>About Me: I am a Computer Science student.</p>
+</section>
+
+<section id="skills">
+    <h1>My Skills</h1>
+    <p>HTML</p>
+    <p>CSS</p>
+    <p>Java</p>
+    <p>Python</p>
+    <p>C Programming</p>
+</section>
+
+<section id="contacts">
+    <h1>Contact Me</h1>
+    <p>Email: gopikakrishnarv@gmail.com</p>
+    <p>Phone: Your Phone Number</p>
+    <p>Location: Kerala</p>
+</section>
+
+<script>
+    function showPage(page) {
+
+        document.querySelectorAll("section").forEach(function(section) {
+            section.style.display = "none";
+        });
+
+        document.getElementById(page).style.display = "block";
+    }
+</script>
+
+</body>
+</html>
+
